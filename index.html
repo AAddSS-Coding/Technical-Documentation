@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>HTML & CSS Basics: A Beginner's Guide</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>HTML & CSS</header>
+      <ul>
+        <li>
+          <a class="nav-link" href="#introduction_to_html_and_css">Introduction to HTML and CSS</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#html_structure">HTML Structure</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#common_html_elements">Common HTML Elements</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#css_basics">CSS Basics</a>
+        </li>
+       
+        <li>
+          <a class="nav-link" href="#the_box_model">The Box Model</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#positioning">Positioning</a>
+        </li>
+
+        <li>
+          <a class="nav-link" href="#display">Display</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#flexbox_overview">Flexbox Overview</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#responsive_design">Responsive Design</a>
+        </li>
+        
+        <li>
+          <a class="nav-link" href="#best_practices_&_resources">Best Practices & Resources</a>
+        </li>
+      </ul>
+    </nav>
+    
+    <main id="main-doc">
+      <section class="main-section" id="introduction_to_html_and_css">
+        <header>Introduction to HTML and CSS</header>
+
+        <p>HTML (HyperText Markup Language) is the standard language used to create webpages. It structures the content by using elements like headings, paragraphs, links, and images.
+        </p>
+        
+        <p>CSS (Cascading Style Sheets) is used to control the appearance of the HTML elements. It defines things like colors, fonts, spacing, and layout.
+        </p>
+
+        <p>
+          Together, HTML and CSS form the backbone of web design.
+        </p>
+      </section>
+      
+      <section class="main-section" id="html_structure">
+        <header>HTML Structure</header>
+        
+        <p>Every HTML page starts with a basic structure. Here's a simple example:</p>
+        
+        <pre><code>&lt;!DOCTYPE html&gt;
+  &lt;html lang="en"&gt;
+    &lt;head&gt;
+      &lt;meta charset="UTF-8"&gt;
+      &lt;title&gt;My First Page&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+      &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;/body&gt;
+  &lt;/html&gt;
+</code></pre>
+
+        <ul>
+          <li><b>&lt;!DOCTYPE html&gt;</b> : Declares the document as HTML5.</li>
+          <li><b>&lt;html&gt;</b> : Root of the HTML document.</li>
+          <li><b>&lt;head&gt;</b> : Contains metadata and links.</li>
+          <li><b>&lt;body&gt;</b> : Contains the visible content of the page.</li>
+        </ul>
+
+      </section>
+      
+      <section class="main-section" id="common_html_elements">
+        <header>Common HTML Elements</header>
+          
+          <h3>Headings</h3>
+            <p>Headings are used as Titles and Subtitles on a page. These are defined using  the heading tag; they range from &lt;h1&gt; (most important) to &lt;h6&gt; (least important). A key to keep in mind is that lower-level headings are usually smaller, but this can be changed with CSS.<p>
+          
+          <h3>Paragraphs and Links</h3>
+              <p>To define a paragraph, you can use the &lt;p&gt; element. A paragraph will always start on a new line and will look a block of text. You can use a break element (&lt;br&gt;) to create a new empty line</p>
+              <p>Links are used to redirect users from one website to another. They can either take them directly onto the website or open a new tab. A hyperlink doesn't have to be just a URL of a website, it can even be button, some text or even a image!<br>To use a hyperlink, you have to enclose the content within a &lt;a&gt; tag and just the href="link-placeholder" attribute to designate the correct link.</p>
+          
+
+          <h3>Images</h3>
+            <p>Images can improve the appearance and usability of a site. An &lt;img&gt; tag is used to add any images to the webpage. The tag itself does <b>NOT</b> add an image to the website, however, it creates space for the image to be referenced with the src link provided. You only need two attributes for the &lt;img&gt;: SRC and ALT. SRC attribute is used for the path of the image whereas the ALT provides extra information if the image cannot be loaded (making the website more user friendly!)
+            </p>
+
+          <h3>Lists</h3>
+            <p>HTML allows developers to group related items into lists. These lists come in 3 different categories: unordered lists, ordered lists, and descriptive lists. Unordered lists (&lt;ul&gt;) will list the items (&lt;li&gt;) with bullet points, Ordered lists (&lt;ol&gt;) will list the items (&lt;li&gt;) with ascending numbers and Descriptive lists (&lt;dl&gt;) will provide each item (&lt;dt&gt;) with a description (&lt;dd&gt;)</p>
+      </section>
+      
+      <section class="main-section" id="css_basics">
+        <header>CSS Basics</header>
+        <p>There are 3 ways to add CSS:</p>
+        <dl>
+          
+          <dt>Inline CSS</dt>
+            <dd>
+              <pre>
+<code>&lt;p style="color: red;"&gt;This text is red.&lt;/p&gt;</code></pre></dd>
+          
+          <dt>Internal CSS</dt>
+            <dd>
+              <pre><code>&lt;style&gt;
+  p {
+    color: blue;
+  }
+&lt;style&gt;</code></pre></dd>
+          
+          <dt>External CSS</dt>
+            <dd>You have to make sure that you link the CSS file to your HTML file using the &lt;link&gt; element as shown below;
+            <br>
+            <pre><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></pre>
+            <pre><code>h1 {
+  font-size: 2rem;
+  color: navy;
+}</code></pre></dd>
+        </dl>
+      </section>
+      
+      <section class="main-section" id="the_box_model">
+        <header>The Box Model</header>
+        <p>The box model is a term used when talking about the design and layout of any elements. The box model consits of 4 different parts;</p>
+        <ul>
+          <li><b>Content</b> - The actual text or image.</li>
+          <li><b>Padding</b> - Space around the content.</li>
+          <li><b>Border</b> - A border around the padding.</li>
+          <li><b>Margin</b> - Space outside the border.</li>
+        </ul>
+      <div class="margin">
+        <div class="border">
+          <div class="padding">
+            <div class="content"></div>
+          </div>
+        </div>
+      </div>
+      </section>
+      
+      <section class="main-section" id="positioning">
+        <header>Positioning</header>
+        <p>The position property specifies which method is used to position the elements. There are 5 different position property to choose from and each has their own benefits;</p>
+        <ul>
+          <li>Static</li>
+          <li>Relative</li>
+          <li>Absolute</li>
+          <li>Fixed</li>
+          <li>Sticky</li>
+        </ul>
+        <p>Once you've chosen a positioning method, you can start adjusting the position by using the top, right, bottom and left properties!
+
+        <h3>Static</h3>
+        <p>Static is the default for HTML. It is not positioned in any special way, just flows with the page and changing any of the properties has no impact on its position</p>
+
+        <h3>Relative</h3>
+        <p>Elements with the relative position will be relative to its default position but then can be adjusted away from its default position using the different directional properties.</p>
+
+        <h3>Absolute</h3>
+        <p>With absolute position, it is positioned relative to its nearest positioned parent. However, if there is no positioned parent, it will be relative to the body element and scroll with the page. Using the absolute position will also allow elements to overlap as it does not flow with the page.<p>
+
+        <h3>Fixed</h3>
+        <p>When an element's position is fixed, it will be positioned relative to the viewport. So even if you scroll, that element will remain on your page no matter how much you scroll!</p>
+
+        <h3>Sticky</h3>
+        <p>Finally, the sticky position is a mix of the fixed and relative position. This changes depending on your scroll position. For example, an element will be positioned relatively but once you scroll down, it will stick to the top until you scroll back up past its original position!</p>
+      </section>
+            
+      <section class="main-section" id="display">
+        <header>Display</header>
+        <p>There are mainly 4 different values that you can give the display property; none, block, inline and inline-block. Some elements like h1, p, div and header are already set to block whereas elements like span, a and img are set by default to inline.
+        <ul>
+          <li><b>None</b> : Will remove the element from the page.</li>
+          <li><b>Block</b> : Starts on a new line and takes up full width available but you can also apply a width and a height property.</li>
+          <li><b>Inline</b> : Flows with the page and only takes up the width needed but you cannot apply a width or a height property.</li>
+          <li><b>Inline-block</b> : This will make the element be inline and will enable to you change the width and height properties.</li>
+        </ul>
+      </section>
+      
+      <section class="main-section" id="flexbox_overview">
+        <header>Flexbox Overview</header>
+        <p>Since we had a look at the different display properties in the previous section, CSS Flexbox makes it easier to build a more flexible and responsive layout. This method allows us to arrange items either in rows or columns. To start using flexbox, you need to set the display property to flex. There are many flex properties that you can play with but we will just look at 3 for the time being;</p>
+        <dl>
+          <dt>Flex-Direction</dt>
+            <dd>Flex-direction specifies the direction of the items within the container, default value is row but there are 4 different values in total.
+              <ul>
+                <li><b>Row</b> : Displays items horizontally from left to right.</li>
+                <li><b>Column</b> : Displays items vertically from top to bottom.</li>
+                <li><b>Row-Reverse</b> : Displays items horizontally from right to left.</li>
+                <li><b>Column-Reverse</b> : Displays items vertically from bottom to top.</li>
+              </ul>
+            </dd>
+
+          <dt>Justify-Content</dt>
+            <dd>This property is used when the content does not take up all the available space on the horizontal axis. There are 6 different values you can choose from;
+              <ul>
+                <li><b>Center</b></li>
+                <li><b>Flex-Start</b></li>
+                <li><b>Flex-End</b></li>
+                <li><b>Space-Around</b></li>
+                <li><b>Space-Between</b></li>
+                <li><b>Space-Evenly</b></li>
+              </ul>
+            </dd>
+
+          <dt>Align-Items</dt>
+            <dd>This property is used to align the contents of the container vertically when they don't use up all of the available vertical space. We will have a look at 4 different values you can use;
+            <ul>
+              <li><b>Center</b> : Positions the contents in the centre of the container</li>
+              <li><b>Flex-Start</b> : Positions the contents at the top of the container</li>
+              <li><b>Flex-End</b> : Positions the contents at the bottom of the container</li>
+              <li><b>Stretch</b> : Stretches the items to fill the vertical space available</li>
+            </ul>
+          </dd>  
+        </dl>
+      </section>
+      
+      <section class="main-section" id="responsive_design">
+        <header>Responsive Design</header>
+        <p>Responsive design is all about making sure that the websites looks good across all devices. A well designed website will automatically adjust for the different screen sizes!
+        <dl>
+          <dt><b>Setting the Viewport</b></dt>
+            <dd>A quick way of making the website responsive is by impleting the following meta tag into the header:
+              <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+            </dd>
+
+          <dt><b>Responsive Images</b></dt>
+            <dd>Responsive images are used to make sure that the images fitted nicely and are the right scale depending on the size of the window. In most cases, you would want to use the following properties to make sure that the image scales nicely:
+            <pre><code> 
+  img{
+    max-width: 100%;
+    height: auto;
+  }</code></pre>
+              This prevents images from scaling too large, while still allowing them to shrink on smaller screens.</dd>
+
+          <dt><b>Responsive Font Size</b></dt>
+            <dd>Finally, instead of using <i>px, em or rem</i> as the units for font size. We can also use the unit <i>vw</i> (viewport width) where 1vw is equal to 1% of the viewport width. For example, if the viewport is 100cm, 1vw will be 1cm.</dd>
+        
+        <dt><b>Media Query</b></dt>
+          <dd>Media queries are a part of CSS that let your website adapt to different screen sizes and devices. They allow you to apply specific CSS styles depending on conditions like:
+            <ul>
+              <li>Width or height of the screen</li>
+              <li>Device type (screen, print, etc.)</li>
+              <li>Orientation (portrait or landscape)</li>
+            </ul>
+            This is how we build responsive websites that work on phones, tablets, and desktops.
+            <br>
+            <h3>Basic Syntax</h3>
+<pre><code>@media (condition) {
+  /* CSS rules here */
+}</code></pre>
+        The condition could be something like max-width: 600px, which targets screens that are 600px wide or smaller.</dd>
+        </dl>
+      </section>
+      
+      <section class="main-section" id="best_practices_&_resources">
+        <header>Best Practices & Resources</header>
+        <ul>
+          <li>Use semantic HTML (&lt;section&gt;, &lt;article&gt;, &lt;nav&gt;, etc.)</li>
+          <li>Keep CSS modular; avoid inline styles when possible.</li>
+          <li>Use classes, not IDs, for reusable styles.</li>
+          <li>Keep your code clean and consistent.</li>
+        </ul>
+
+      <p>Great Resources:</p>
+        <ul>
+          <li><a href="https://developer.mozilla.org/">MDN Web Docs</a></li>
+          <li><a href="https://css-tricks.com/">CSS Tricks</a></li>
+          <li><a href="https://www.freecodecamp.org/">freeCodeCamp</a></li>
+        </ul>
+      </section>
+    </main>
+  <footer>
+  <hr>
+  <p>
+    This page was created as a freeCodeCamp project for educational purposes.
+    Most content was paraphrased or referenced from
+    <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a>.
+  </p>
+</footer>
+  </body>
+</html>
